@@ -1,3 +1,11 @@
+## <small>6.1.1366 (2026-12-19)</small>
+
+* Release v6.1.1366. ([86fd2ea](https://github.com/image-charts/mjml-chart/commit/86fd2ea))
+* update deps ([0a1c823](https://github.com/image-charts/mjml-chart/commit/0a1c823))
+* docs(changelog): updated ([bbe30b5](https://github.com/image-charts/mjml-chart/commit/bbe30b5))
+
+
+
 ## <small>6.1.1365 (2026-12-18)</small>
 
 * Release v6.1.1365. ([948abd1](https://github.com/image-charts/mjml-chart/commit/948abd1))
